@@ -1,0 +1,23 @@
+[project]
+name = "llm-mcp-demo"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Tom Chang",email = "ckf30098@yahoo.com.tw"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+
+dependencies = [
+    "langchain",
+    "langchain-community",
+    "ollama",
+    "pydantic"
+]
+
+[tool.poetry]
+packages = [{include = "llm_mcp_demo", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
