@@ -10,18 +10,6 @@ Tool Calling via Subprocess: Demonstrates a robust method for a LangChain tool t
 
 Weather Simulation: The MCP server provides a mocked weather service for a specific location (Chandler, AZ).
 
-Project Structure
-llm-mcp-demo/
-├── src/
-│   └── llm_mcp_demo/
-│       ├── __init__.py
-│       ├── main.py                # LangChain Agent application
-│       └── mcp_weather_server.py  # The MCP tool server
-├── poetry.lock
-├── pyproject.toml
-└── README.md                    # This file
-
-
 Prerequisites
 Before running the project, please ensure you have the following software installed:
 
