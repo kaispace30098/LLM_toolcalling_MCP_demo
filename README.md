@@ -1,7 +1,9 @@
 LLM MCP Demo
+
 This project is a minimal viable product (MVP) demonstrating how to integrate an LLM agent with a custom tool using the Model Context Protocol (MCP). The core of this demo is a LangChain agent that communicates with a separate Python subprocess, which acts as an MCP server.
 
 Core Features
+
 LangChain Agent: Uses a Zero-Shot ReAct agent to reason about user queries and decide when to call the get_weather tool.
 
 MCP Server: A simple Python script that acts as a weather tool server, communicating via standard input/output (stdin/stdout).
@@ -12,15 +14,10 @@ Weather Simulation: The MCP server provides a mocked weather service for a speci
 
 Prerequisites
 Before running the project, please ensure you have the following software installed:
-
 Python 3.11
-
 Poetry: A dependency management tool for Python. If not already installed, please refer to the official Poetry website for instructions.
-
 Ollama: Used to run the LLM locally. Please download and install from the official Ollama website.
-
 After installing Ollama, run the following command to download the qwen3:1.7b model:
-
 ollama pull qwen3:1.7b
 
 
